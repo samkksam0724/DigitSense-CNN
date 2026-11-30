@@ -1,21 +1,21 @@
-# Deep Neural Network for Image Classification with MNIST
-This notebook demonstrates building deep neural network classifiers for handwritten digit classification on the MNIST dataset. Various model architectures and techniques are implemented using TensorFlow and Keras.
+# DigitSense-CNN
 
-#### The models implemented include:
+Handwritten digit classification on the MNIST dataset (0–9) using Python, TensorFlow 2, and Keras. This project compares a baseline fully connected Multilayer Perceptron (MLP) against a regularized Convolutional Neural Network (CNN) as part of practical deep learning coursework.
 
-* Basic multi-layer perceptron (MLP) with fully connected layers
-* Convolutional neural networks (CNN) with convolutional and pooling layers
-* Dropout regularization and learning rate decay for improved generalizability
-* Data augmentation to expand the training dataset
-  
-These models achieve over 97-99% accuracy on the MNIST test dataset, competitive with state-of-the-art results. Through accessible code examples and detailed comments, readers can understand the fundamentals of deep learning and apply these learnings to tackle their machine learning problems.
+## Overview
+- **Dataset:** MNIST (60,000 training images and 10,000 test images, 28x28 grayscale)
+- **Baseline Model:** Fully connected MLP with ReLU hidden layers and Softmax output (~97% test accuracy)
+- **CNN Model:** `Conv2D` and `MaxPooling2D` layers with Dropout regularization, learning rate decay, and data augmentation (~99% test accuracy)
 
-### Image of CNN model:
+## Tech Stack
+- Python 3
+- TensorFlow 2 / Keras
+- NumPy
+- Matplotlib
 
-![CNN](https://raw.githubusercontent.com/KiraTheGenius/Deep-Learning-MNIST-TF2-Keras/main/CNN_Architecture.png "CNN Architecture")
+## Quick Start (Google Colab or Jupyter)
+1. Open `mnist_keras_cnn.ipynb` in [Google Colab](https://colab.research.google.com/) or Jupyter Notebook.
+2. Run all cells to normalize the MNIST images, train the CNN model, and evaluate accuracy on the 10,000-image test split.
 
-The goal is to provide a practical introductory notebook covering neural network best practices using TensorFlow and Keras, applicable for those wanting hands-on experience in deep learning for computer vision tasks. Readers should finish with an understanding of how to build, train, and evaluate complex models using the latest frameworks.
-
-I would like to acknowledge that the initial impetus and direction for creating these deep learning models came from what I learned in Mahmood Karimian's excellent Deep Learning course at Rahnema College.
-
-Let me know if you have any other questions!
+## Attribution & License
+Adapted from [amirvalipour-se/Deep-Learning-MNIST](https://github.com/amirvalipour-se/Deep-Learning-MNIST) under the [MIT License](LICENSE).
